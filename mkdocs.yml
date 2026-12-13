@@ -1,0 +1,6 @@
+site_name: Shalom Zivomandizvidza - Resume
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Research: research.md
